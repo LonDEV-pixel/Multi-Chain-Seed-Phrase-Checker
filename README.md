@@ -51,3 +51,5 @@ python main.py
 ## Downloads
 
 Latest public builds are on the [Releases page](https://github.com/LonDEV-pixel/Multi-Chain-Seed-Phrase-Checker/releases).
+
+# ![Seed Phrase Checker](https://raw.githubusercontent.com/LonDEV-pixel/Multi-Chain-Seed-Phrase-Checker/refs/heads/main/Seed%20Phrase%20Balance%20Checker.png)
