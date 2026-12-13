@@ -12,7 +12,7 @@ Built by Python.
 
 There are two ways to use Multi Chain Seed Phrase Checker:
 
-### Option A — Download a release (highly recommended)
+### Option A — Download a release (highly recommended) ✅
 
 Grab the latest build from the [Releases page](https://github.com/LonDEV-pixel/Multi-Chain-Seed-Phrase-Checker/releases). No Python installation needed. Just run the Seed Phrase Checker.exe
 
